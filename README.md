@@ -24,4 +24,4 @@ The uploaded ZIP is unchanged from the validated 8 December 2026 archive. Its SH
 
 ## Access
 
-This is a private review repository. Readers need access granted by the repository owner. It is not an anonymously accessible public research-code link.
+This repository is public. Editors and reviewers can view the documentation and download the archive without signing in to GitHub. The original archive was prepared on 8 December 2026 and made publicly available on 11 December 2026.
